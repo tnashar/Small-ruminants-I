@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Small Ruminant Viral Diseases — Infographic</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; background-color: #f6f9fc; }
+    .card { transition: transform .22s ease, box-shadow .22s ease; cursor: pointer; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(12, 24, 40, 0.08); }
+    .details { transition: max-height .35s ease, visibility .35s ease; overflow: hidden; }
+    .rotate { transition: transform .25s ease; }
+    .card:focus { outline: 3px solid rgba(59,130,246,0.18); outline-offset: 4px; }
+    /* Ensure icons align */
+    .icon-wrap { width: 38px; height: 38px; display:flex; align-items:center; justify-content:center; border-radius:8px; background: rgba(255,255,255,0.6); }
+  </style>
+</head>
+<body class="p-6 sm:p-10">
+
+  <div class="max-w-6xl mx-auto">
+
+    <!-- Header -->
+    <header class="text-center mb-8 bg-white p-6 rounded-2xl shadow">
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-800">Small Ruminant Viral Diseases — Key Facts</h1>
+      <p class="mt-2 text-gray-600 max-w-2xl mx-auto">Concise, clickable briefing on five major viral diseases of sheep and goats. Click a header to reveal concise bullet points.</p>
+    </header>
+
+    <!-- Grid -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+      <!-- Bluetongue -->
+      <article class="card bg-white rounded-2xl overflow-hidden" tabindex="0" aria-labelledby="bt-title">
+        <div class="flex items-center justify-between p-5 bg-sky-100" onclick="toggle('bt')" role="button" aria-expanded="false">
+          <div class="flex items-center gap-4">
+            <div class="icon-wrap"><i data-lucide="wind" class="w-5 h-5 text-sky-600"></i></div>
+            <h2 id="bt-title" class="text-xl sm:text-2xl font-semibold text-sky-800">Bluetongue (BTV)</h2>
+          </div>
+          <i id="icon-bt" data-lucide="chevrons-down" class="w-6 h-6 text-sky-600 rotate"></i>
+        </div>
+
+        <div id="bt" class="details max-h-0 invisible bg-gray-50 p-5 text-gray-700">
+          <ul class="space-y-2 list-disc list-inside text-sm">
+            <li><strong>Agent:</strong> Reoviridae (Orbivirus); ~29 serotypes.</li>
+            <li><strong>Pathogenesis:</strong> Replicates in macrophages/endothelium → vascular injury, hemorrhage, pulmonary edema.</li>
+            <li><strong>Transmission:</strong> Culicoides midges (seasonal); possible semen/colostrum transmission.</li>
+            <li><strong>Signs:</strong> Fever, oral/nasal erosions, excessive salivation, coronary band lesions, weight loss; abortions in ewes.</li>
+            <li><strong>Diagnosis:</strong> Competitive ELISA (VP7), RT‑PCR, virus isolation from blood/tissues.</li>
+            <li><strong>Control:</strong> Vaccination (inactivated/live-attenuated where used), movement control; vector control is limited in effectiveness.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- PPR -->
+      <article class="card bg-white rounded-2xl overflow-hidden" tabindex="0" aria-labelledby="ppr-title">
+        <div class="flex items-center justify-between p-5 bg-amber-100" onclick="toggle('ppr')" role="button" aria-expanded="false">
+          <div class="flex items-center gap-4">
+            <div class="icon-wrap"><i data-lucide="thermometer" class="w-5 h-5 text-amber-600"></i></div>
+            <h2 id="ppr-title" class="text-xl sm:text-2xl font-semibold text-amber-800">Peste des Petits Ruminants (PPR)</h2>
+          </div>
+          <i id="icon-ppr" data-lucide="chevrons-down" class="w-6 h-6 text-amber-600 rotate"></i>
+        </div>
+
+        <div id="ppr" class="details max-h-0 invisible bg-gray-50 p-5 text-gray-700">
+          <ul class="space-y-2 list-disc list-inside text-sm">
+            <li><strong>Agent:</strong> Paramyxoviridae (Morbillivirus).</li>
+            <li><strong>Pathogenesis:</strong> Systemic infection of lymphocytes/epithelium → severe enteric/respiratory disease.</li>
+            <li><strong>Transmission:</strong> Close contact; virus shed in secretions; highly contagious.</li>
+            <li><strong>Signs:</strong> High fever, necrotic stomatitis, purulent ocular/nasal discharge, severe diarrhea, bronchopneumonia; high mortality in goats.</li>
+            <li><strong>Diagnosis:</strong> Antigen-capture ELISA, RT‑PCR, serology (competitive ELISA).</li>
+            <li><strong>Control:</strong> Attenuated vaccine for endemic areas; surveillance and movement controls for disease-free zones.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Border Disease -->
+      <article class="card bg-white rounded-2xl overflow-hidden" tabindex="0" aria-labelledby="bd-title">
+        <div class="flex items-center justify-between p-5 bg-teal-100" onclick="toggle('bd')" role="button" aria-expanded="false">
+          <div class="flex items-center gap-4">
+            <div class="icon-wrap"><i data-lucide="zap" class="w-5 h-5 text-teal-600"></i></div>
+            <h2 id="bd-title" class="text-xl sm:text-2xl font-semibold text-teal-800">Border Disease</h2>
+          </div>
+          <i id="icon-bd" data-lucide="chevrons-down" class="w-6 h-6 text-teal-600 rotate"></i>
+        </div>
+
+        <div id="bd" class="details max-h-0 invisible bg-gray-50 p-5 text-gray-700">
+          <ul class="space-y-2 list-disc list-inside text-sm">
+            <li><strong>Agent:</strong> Pestivirus (Flaviviridae).</li>
+            <li><strong>Pathogenesis:</strong> In utero infection → outcomes depend on gestational stage (fetal death, PI lambs, CNS myelin damage).</li>
+            <li><strong>Transmission:</strong> Direct contact; persistently infected (PI) animals shed virus lifelong.</li>
+            <li><strong>Signs:</strong> 'Hairy shaker' lambs: tremors, abnormal fleece, ataxia; reproductive losses if infected early.</li>
+            <li><strong>Diagnosis:</strong> Virus isolation, RT‑PCR, antigen ELISA; PI animals may be seronegative.</li>
+            <li><strong>Control:</strong> Remove PI animals, biosecurity; no reliable cross-protective vaccine (BVD vaccines not recommended).</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Orf -->
+      <article class="card bg-white rounded-2xl overflow-hidden" tabindex="0" aria-labelledby="orf-title">
+        <div class="flex items-center justify-between p-5 bg-rose-100" onclick="toggle('orf')" role="button" aria-expanded="false">
+          <div class="flex items-center gap-4">
+            <div class="icon-wrap"><i data-lucide="bandage" class="w-5 h-5 text-rose-600"></i></div>
+            <h2 id="orf-title" class="text-xl sm:text-2xl font-semibold text-rose-800">Orf (Contagious Ecthyma)</h2>
+          </div>
+          <i id="icon-orf" data-lucide="chevrons-down" class="w-6 h-6 text-rose-600 rotate"></i>
+        </div>
+
+        <div id="orf" class="details max-h-0 invisible bg-gray-50 p-5 text-gray-700">
+          <ul class="space-y-2 list-disc list-inside text-sm">
+            <li><strong>Agent:</strong> Parapoxvirus (Poxviridae).</li>
+            <li><strong>Pathogenesis:</strong> Localized skin infection → papules → pustules → thick crusts; lesions self-resolve.</li>
+            <li><strong>Transmission:</strong> Direct contact; scabs are highly infectious and persistent in environment.</li>
+            <li><strong>Signs:</strong> Pustular lesions on muzzle, mouth, teats, feet; high morbidity in young, low mortality.</li>
+            <li><strong>Diagnosis:</strong> Clinical; PCR/EM or virus isolation if needed.</li>
+            <li><strong>Control:</strong> Strategic vaccination during outbreaks (scarified skin application); zoonotic—use PPE.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Sheeppox / Goatpox -->
+      <article class="card bg-white rounded-2xl overflow-hidden" tabindex="0" aria-labelledby="sp-title">
+        <div class="flex items-center justify-between p-5 bg-purple-100" onclick="toggle('sp')" role="button" aria-expanded="false">
+          <div class="flex items-center gap-4">
+            <div class="icon-wrap"><i data-lucide="virus" class="w-5 h-5 text-purple-600"></i></div>
+            <h2 id="sp-title" class="text-xl sm:text-2xl font-semibold text-purple-800">Sheeppox & Goatpox (Capripox)</h2>
+          </div>
+          <i id="icon-sp" data-lucide="chevrons-down" class="w-6 h-6 text-purple-600 rotate"></i>
+        </div>
+
+        <div id="sp" class="details max-h-0 invisible bg-gray-50 p-5 text-gray-700">
+          <ul class="space-y-2 list-disc list-inside text-sm">
+            <li><strong>Agent:</strong> Capripoxvirus (Poxviridae).</li>
+            <li><strong>Pathogenesis:</strong> Strong epithelial tropism → proliferative skin nodules and systemic disease.</li>
+            <li><strong>Transmission:</strong> Entry via skin wounds; scabs viable for months; possible aerosol and arthropod spread.</li>
+            <li><strong>Signs:</strong> Fever, respiratory signs, proliferative nodules, mucosal ulceration; high morbidity/mortality in naïve flocks.</li>
+            <li><strong>Diagnosis:</strong> EM, PCR, virus isolation, IHC; clinical recognition in outbreaks.</li>
+            <li><strong>Control:</strong> Exclusion in disease-free areas; vaccination and movement control in endemic zones.</li>
+          </ul>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-8 bg-white p-5 rounded-2xl shadow text-gray-700">
+      <h3 class="font-semibold text-lg mb-2 flex items-center gap-2"><i data-lucide="shield" class="w-5 h-5"></i>Pillars of control</h3>
+      <ul class="list-disc list-inside ml-5 space-y-1 text-sm">
+        <li>Accurate laboratory diagnosis (ELISA, RT‑PCR) and surveillance.</li>
+        <li>Targeted vaccination where effective, biosecurity and movement restrictions.</li>
+        <li>Removal of persistently infected animals (where relevant) and environmental control of infectious material.</li>
+      </ul>
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    lucide.createIcons();
+
+    function toggle(id){
+      const panel = document.getElementById(id);
+      const icon = document.getElementById('icon-'+id);
+      const closed = panel.classList.contains('max-h-0');
+      const header = panel.previousElementSibling;
+      if (header && header.getAttribute('role') === 'button') {
+        header.setAttribute('aria-expanded', String(closed));
+      }
+      if(closed){
+        panel.classList.remove('max-h-0','invisible');
+        panel.classList.add('max-h-screen','visible');
+        if(icon) icon.style.transform = 'rotate(180deg)';
+      } else {
+        panel.classList.add('max-h-0','invisible');
+        panel.classList.remove('max-h-screen','visible');
+        if(icon) icon.style.transform = 'rotate(0deg)';
+      }
+    }
+
+    // keyboard activation
+    document.querySelectorAll('[role="button"]').forEach(btn => {
+      btn.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          btn.click();
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
